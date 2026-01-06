@@ -1,0 +1,10 @@
+Альтернативы virustotal:
+
+https://metadefender.com/
+https://virusscan.jotti.org/ru-RU/scan-file
+https://www.virscan.org/apis
+
+
+Find URL's:
+
+https://urlscan.io/search/#burgerkingrus.ru
